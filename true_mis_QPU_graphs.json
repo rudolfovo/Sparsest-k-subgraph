@@ -1,0 +1,14 @@
+{
+    "QPU_graph_50": 15, 
+    "QPU_graph_75": 25,
+    "QPU_graph_100": 32,
+    "QPU_graph_200": 63, 
+    "QPU_graph_300": 95, 
+    "QPU_graph_400": 123, 
+    "QPU_graph_500": 151, 
+    "QPU_graph_600": 178, 
+    "QPU_graph_700": 208,
+    "QPU_graph_800": 231,
+    "QPU_graph_900": 256,
+    "QPU_graph_1000": 284
+}

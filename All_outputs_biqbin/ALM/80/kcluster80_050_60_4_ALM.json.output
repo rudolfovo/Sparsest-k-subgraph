@@ -1,0 +1,30 @@
+BiqBin parameters:
+    init_bundle_iter = 5
+     max_bundle_iter = 15
+          triag_iter = 5
+           pent_iter = 5
+           hept_iter = 5
+      max_outer_iter = 20
+          extra_iter = 10
+    violated_TriIneq = 0.050000
+             TriIneq = 810
+      adjust_TriIneq = 1
+            PentIneq = 5000
+           HeptaIneq = 5000
+         Pent_Trials = 60
+        Hepta_Trials = 50
+        include_Pent = 1
+       include_Hepta = 1
+                root = 0
+            use_diff = 1
+          time_limit = 0
+   branchingStrategy = 1
+
+Nodes = 1
+Root node bound = 217944.95
+Maximum value = 217944
+Solution = ( 1 2 4 5 6 7 8 10 11 13 14 15 17 18 21 22 25 27 28 29 30 31 32 34 35 36 38 39 41 43 44 45 46 49 50 51 52 53 54 55 57 58 59 60 61 62 63 64 65 66 67 68 69 70 72 74 75 76 77 78 )
+Time = 2.56 s
+
+Number of cores: 60
+Maximum number of workers used: 0

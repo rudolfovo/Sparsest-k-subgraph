@@ -1,0 +1,30 @@
+{
+     "QPU_graph_50": {
+          "k": 16,
+          "edges": 1
+     },
+     "QPU_graph_75": {
+          "k": 26,
+          "edges": 4
+     },
+     "QPU_graph_100": {
+          "k": 33,
+          "edges": 1
+     },
+     "QPU_graph_200": {
+          "k": 64,
+          "edges": 3
+     },
+     "QPU_graph_300": {
+          "k": 96,
+          "edges": 2
+     },
+     "QPU_graph_400": {
+          "k": 124,
+          "edges": 3
+     },
+     "QPU_graph_500": {
+          "k": 152,
+          "edges": 1
+     }
+}

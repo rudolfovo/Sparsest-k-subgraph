@@ -1,0 +1,20 @@
+# Python version
+python_version >= 3.12
+
+# Dependencies
+dimod==0.12.20
+dwave_cloud_client==0.13.5
+dwave_inspector==0.5.4
+dwave_inspectorapp==0.3.3
+dwave_neal==0.6.0
+dwave_networkx==0.8.17
+dwave_preprocessing==0.6.8
+dwave_samplers==1.5.0
+dwave_system==1.30.0
+joblib==1.4.2
+matplotlib==3.10.6
+minorminer==0.2.18
+networkx==3.4.2
+numpy==2.3.2
+pandas==2.3.2
+termcolor==3.1.0
