@@ -20,11 +20,11 @@ BiqBin parameters:
           time_limit = 0
    branchingStrategy = 1
 
-Nodes = 395
-Root node bound = 64549.57
+Nodes = 387
+Root node bound = 64549.64
 Maximum value = 64546
 Solution = ( 2 5 7 9 10 12 13 14 15 17 18 20 21 23 25 28 29 31 32 35 39 41 42 44 45 47 49 50 53 55 56 60 61 66 67 69 71 77 78 80 )
-Time = 89.55 s
+Time = 76.34 s
 
-Number of cores: 60
+Number of cores: 1000
 Maximum number of workers used: 17

@@ -24,7 +24,7 @@ Nodes = 1
 Root node bound = 8266.72
 Maximum value = 8266
 Solution = ( 1 2 3 4 5 7 9 11 14 15 16 17 24 25 26 33 36 38 39 40 )
-Time = 1.22 s
+Time = 0.27 s
 
-Number of cores: 60
+Number of cores: 1000
 Maximum number of workers used: 0
