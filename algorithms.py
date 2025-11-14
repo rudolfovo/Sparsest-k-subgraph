@@ -1,5 +1,7 @@
-# TODO: docstings
-# TODO: Add random seed preset for samplers to allow reproducibility.
+#----------------------------------------------------------------
+# This code is written by Roman Kužel
+# email: roman.kuzel@rudolfovo.eu
+#----------------------------------------------------------------
 
 # Required: Python 3.12
 
