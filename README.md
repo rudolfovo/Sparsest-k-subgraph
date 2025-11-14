@@ -23,7 +23,7 @@ Python verison >= 3.12
 ---
 
 ### Code Files
-- **`algorithms.py`** – Contains the algorithms for all the iterative methods  
+- **`algorithms.py`** – Contains the algorithms for all the iterative methods. This code is written by Roman Kužel. (email: roman.kuzel@rudolfovo.eu)
 - **`generate_QPU_graphs.py`** - Generate the Zephyr topology graphs
 - **`get_embedding_ER_graphs.py`**  Getting the embeddings (clique embeddings for non-zero quadratic terms and standard embeddings for zero quadratic terms) for the ER graphs. 
 - **`run_experiment_new_topology_QPU_graphs.py`** – Computing the solutions with the iterative methods for QPU graphs
